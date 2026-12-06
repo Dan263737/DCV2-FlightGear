@@ -1,6 +1,6 @@
 # DCV2 — Dynamic Cockpit View 2 for FlightGear
 
-**Version:** 0.5.0 · **Status:** experimental / test build
+**Version:** 0.5.0 · **Status:** experimental / test build, built for: Flightgeat 2024.1
 
 DCV2 is a standalone FlightGear add-on that adds acceleration-driven cockpit-view movement, dynamic field of view (FOV), and subtle camera vibration. It is designed to make the virtual pilot's view feel like it has mass and inertia instead of behaving like a rigid camera.
 
@@ -70,10 +70,6 @@ The main acceleration inputs are read from:
 
 Different aircraft and FDMs can expose different acceleration behaviour and axis conventions. If `input-valid` is `0`, the expected acceleration properties are not available to DCV2.
 
-## Testing status
-
-The 0.4.0 add-on module was reported working in an initial F-16 test. Version 0.5.0 changes the motion model and shake generation, so **this version needs fresh in-simulator testing** before it should be considered stable. It has been checked for XML well-formedness and reviewed as source code, but it has not been run in FlightGear by the maintainer environment.
-
 Please include the following when reporting a problem:
 
 - FlightGear version and operating system
@@ -107,7 +103,3 @@ DCV2_Addon/
 ## Contributing
 
 Bug reports and test feedback are welcome. Before opening an issue, check whether it has already been reported. For code changes, describe the FlightGear version and aircraft/FDM used for testing.
-
-## License
-
-No license has been declared yet. Until a license is added, do not assume that the code may be redistributed or modified. The project maintainer should choose and add a license before inviting outside code contributions.
