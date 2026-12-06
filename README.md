@@ -1,17 +1,19 @@
 # DCV2 — Dynamic Cockpit View 2 for FlightGear
 
-**Version:** 0.5.0 · **Status:** experimental / test build, built for: Flightgeat 2024.1
+**Version:** 0.5.0 · **Release:** first public release · **Status:** experimental / test build · **Target:** FlightGear 2024.1
 
-DCV2 is a standalone FlightGear add-on that adds acceleration-driven cockpit-view movement, dynamic field of view (FOV), and subtle camera vibration. It is designed to make the virtual pilot's view feel like it has mass and inertia instead of behaving like a rigid camera.
+DCV2 is a standalone FlightGear add-on that adds acceleration-driven cockpit-view movement, dynamic field of view (FOV), and camera vibration. It is designed to make the virtual pilot's view feel like it has mass and inertia instead of behaving like a rigid camera.
+
+DCV2 v0.5.0 is the first public release. It has been tested in FlightGear 2024.1. The project is experimental, and behaviour may vary depending on the aircraft and its flight dynamics model (FDM).
 
 > DCV2 is an independent community project and is not affiliated with or endorsed by the FlightGear project.
 
 ## Features
 
-- **Spring-based head movement:** the view lags under acceleration, with a small amount of inertial overshoot and a more controlled return when G-load is released.
+- **Spring-based head movement:** the view lags under acceleration, with a small amount of inertial overshoot and a controlled return when G-load is released.
 - **Dynamic FOV:** FOV widens under positive longitudinal acceleration and narrows under braking. The effect eases back toward the user's base FOV.
-- **Camera shake:** smooth, band-limited noise driven by rapid acceleration changes and the available ground-shake signal. It is intentionally much softer than the earliest prototype.
-- **In-simulator settings:** enable/disable DCV2, adjust head movement strength, FOV intensity, and shake strength from the `DCV2` menu.
+- **Camera shake:** smooth, band-limited noise driven by rapid acceleration changes and the available ground-shake signal.
+- **In-simulator settings:** enable or disable DCV2 and adjust head movement strength, FOV intensity, and shake strength from the `DCV2` menu.
 - **Native add-on installation:** no edits to FlightGear's core data files are required.
 
 ## Install
@@ -26,14 +28,14 @@ DCV2 is a standalone FlightGear add-on that adds acceleration-driven cockpit-vie
 
 You can also load the folder with FlightGear's `--addon=/path/to/DCV2_Addon` command-line option.
 
-## Upgrade from an earlier prototype
+## Note for users who installed a development build manually
 
 Do not run two copies of DCV2 at the same time.
 
 1. Close FlightGear.
-2. Remove/disable the older DCV2 add-on module folder in the Launcher, then add the new `DCV2_Addon` folder.
+2. Remove or disable the older DCV2 add-on module folder in the Launcher, then add the new `DCV2_Addon` folder.
 3. Move any older `dcv2.nas` or `fgcockpitmotion.nas` file out of `%APPDATA%/flightgear.org/Nasal` so it cannot run alongside this module.
-4. If you previously patched `FG_ROOT/gui/dialogs/cockpit-view.xml`, keep your backup. The native add-on no longer needs that patch; restore the backup only after checking that it is the correct original file.
+4. If you previously patched `FG_ROOT/gui/dialogs/cockpit-view.xml`, keep your backup. The native add-on does not need that patch; restore the backup only after checking that it is the correct original file.
 5. Start FlightGear and check **DCV2 → DCV2 Settings**.
 
 ## Settings
@@ -70,7 +72,7 @@ The main acceleration inputs are read from:
 
 Different aircraft and FDMs can expose different acceleration behaviour and axis conventions. If `input-valid` is `0`, the expected acceleration properties are not available to DCV2.
 
-Please include the following when reporting a problem:
+When reporting a problem, please include:
 
 - FlightGear version and operating system
 - Aircraft name and FDM, if known
