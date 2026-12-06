@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+    <meta>
+        <file-type type="string">FlightGear add-on metadata</file-type>
+        <format-version type="int">1</format-version>
+    </meta>
+    <addon>
+        <identifier type="string">org.dcv2.flightgear.DynamicCockpitView2</identifier>
+        <name type="string">DCV2 - Dynamic Cockpit View 2</name>
+        <version type="string">0.5.0</version>
+        <short-description type="string">Spring-based inertial cockpit movement, adjustable camera shake and dynamic FOV.</short-description>
+        <long-description type="string">An experimental FlightGear add-on that adds spring-based acceleration-driven cockpit movement, band-limited camera shake and dynamic field of view. Includes a dedicated settings dialog and does not modify FlightGear core data files.</long-description>
+        <min-FG-version type="string">2020.1.0</min-FG-version>
+        <max-FG-version type="string">none</max-FG-version>
+    </addon>
+</PropertyList>
