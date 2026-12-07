@@ -17,8 +17,14 @@ DCV2 v0.5.0 is the first public release. It has been tested in FlightGear 2024.1
 - **Native add-on installation:** no edits to FlightGear's core data files are required.
 <img width="2040" height="1144" alt="pic1" src="https://github.com/user-attachments/assets/0f944927-fffb-4bc1-85c2-fdc24dc34c16" />
 
-
+Speed up and applying brakes in F16 (BGSF):
 https://github.com/user-attachments/assets/de595c7a-1a0c-414c-a093-569d78d3385e
+
+
+
+Taxiing in SAAB 35 Draken (BIKF):
+https://github.com/user-attachments/assets/e1519541-34e9-4f41-93c9-92fa2489ec8c
+
 
 
 
