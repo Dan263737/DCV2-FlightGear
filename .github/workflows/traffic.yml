@@ -13,8 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Stazeni a ulozeni dat
-        uses: jgehrcke/github-repo-stats@v1
+        uses: jgehrcke/github-repo-stats@RELEASE
         with:
-          gh_token: ${{ secrets.TRAFFIC_TOKEN }}
-          repository: ${{ github.repository }}
-          target_branch: main
+          ghtoken: ${{ secrets.TRAFFIC_TOKEN }}
+          repositories: ${{ github.repository }}
+          databranch: github-repo-stats
