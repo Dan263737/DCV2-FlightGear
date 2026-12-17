@@ -18,7 +18,8 @@ DCV2 is a standalone FlightGear add-on that adds acceleration-driven cockpit-vie
 - **Reset to defaults:** restore all DCV2 effect settings from the settings dialog. The **Remember settings** preference is preserved.
 - **Native add-on installation:** no edits to FlightGear's core data files are required.
 
-<img width="2040" height="1144" alt="DCV2 screenshot" src="https://github.com/user-attachments/assets/0f944927-fffb-4bc1-85c2-fdc24dc34c16" />
+<img width="897" height="1600" alt="WhatsApp Image 2026-12-17 at 19 54 26" src="https://github.com/user-attachments/assets/3f76e761-803a-4322-bdf7-f0fbdc3afb71" />
+
 
 **F-16 acceleration and braking demo:**  
 https://github.com/user-attachments/assets/de595c7a-1a0c-414c-a093-569d78d3385e
