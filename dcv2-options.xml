@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+    <name>dcv2-options</name>
+    <layout>vbox</layout>
+    <width>430</width>
+
+    <text>
+        <halign>center</halign>
+        <label>DCV2 - Dynamic Cockpit View 2</label>
+    </text>
+    <hrule />
+
+    <checkbox>
+        <halign>left</halign>
+        <label>Enable DCV2 camera motion</label>
+        <property>/sim/dcv2/enabled</property>
+        <live>true</live>
+        <binding><command>dialog-apply</command></binding>
+    </checkbox>
+
+    <group>
+        <layout>hbox</layout>
+        <text>
+            <label>Head movement strength</label>
+            <enable><property>/sim/dcv2/enabled</property></enable>
+        </text>
+        <text>
+            <halign>center</halign>
+            <label>1.15</label>
+            <format>%2.2f</format>
+            <live>true</live>
+            <property>/sim/dcv2/motion-scale</property>
+            <enable><property>/sim/dcv2/enabled</property></enable>
+        </text>
+    </group>
+    <slider>
+        <min>0.0</min>
+        <max>1.6</max>
+        <step>0.05</step>
+        <property>/sim/dcv2/motion-scale</property>
+        <live>true</live>
+        <binding><command>dialog-apply</command></binding>
+        <enable><property>/sim/dcv2/enabled</property></enable>
+    </slider>
+
+    <checkbox>
+        <halign>left</halign>
+        <label>Enable dynamic FOV</label>
+        <property>/sim/dcv2/fov-enabled</property>
+        <live>true</live>
+        <enable><property>/sim/dcv2/enabled</property></enable>
+        <binding><command>dialog-apply</command></binding>
+    </checkbox>
+
+    <group>
+        <layout>hbox</layout>
+        <text>
+            <label>FOV intensity (deg/G)</label>
+            <enable>
+                <and>
+                    <property>/sim/dcv2/enabled</property>
+                    <property>/sim/dcv2/fov-enabled</property>
+                </and>
+            </enable>
+        </text>
+        <text>
+            <halign>center</halign>
+            <label>2.60</label>
+            <format>%2.2f</format>
+            <live>true</live>
+            <property>/sim/dcv2/fov-deg-per-g</property>
+            <enable>
+                <and>
+                    <property>/sim/dcv2/enabled</property>
+                    <property>/sim/dcv2/fov-enabled</property>
+                </and>
+            </enable>
+        </text>
+    </group>
+    <slider>
+        <min>0.0</min>
+        <max>8.0</max>
+        <step>0.25</step>
+        <property>/sim/dcv2/fov-deg-per-g</property>
+        <live>true</live>
+        <binding><command>dialog-apply</command></binding>
+        <enable>
+            <and>
+                <property>/sim/dcv2/enabled</property>
+                <property>/sim/dcv2/fov-enabled</property>
+            </and>
+        </enable>
+    </slider>
+
+    <hrule />
+    <text>
+        <label>In-flight camera shake</label>
+    </text>
+    <checkbox>
+        <halign>left</halign>
+        <label>Enable in-flight shake</label>
+        <property>/sim/dcv2/shake-air-enabled</property>
+        <live>true</live>
+        <enable><property>/sim/dcv2/enabled</property></enable>
+        <binding><command>dialog-apply</command></binding>
+    </checkbox>
+    <group>
+        <layout>hbox</layout>
+        <text>
+            <label>In-flight shake intensity</label>
+            <enable>
+                <and>
+                    <property>/sim/dcv2/enabled</property>
+                    <property>/sim/dcv2/shake-air-enabled</property>
+                </and>
+            </enable>
+        </text>
+        <text>
+            <halign>center</halign>
+            <label>0.22</label>
+            <format>%2.2f</format>
+            <live>true</live>
+            <property>/sim/dcv2/shake-air-scale</property>
+            <enable>
+                <and>
+                    <property>/sim/dcv2/enabled</property>
+                    <property>/sim/dcv2/shake-air-enabled</property>
+                </and>
+            </enable>
+        </text>
+    </group>
+    <slider>
+        <min>0.0</min>
+        <max>1.0</max>
+        <step>0.05</step>
+        <property>/sim/dcv2/shake-air-scale</property>
+        <live>true</live>
+        <binding><command>dialog-apply</command></binding>
+        <enable>
+            <and>
+                <property>/sim/dcv2/enabled</property>
+                <property>/sim/dcv2/shake-air-enabled</property>
+            </and>
+        </enable>
+    </slider>
+
+    <text>
+        <label>Ground camera shake</label>
+    </text>
+    <checkbox>
+        <halign>left</halign>
+        <label>Enable ground shake</label>
+        <property>/sim/dcv2/shake-ground-enabled</property>
+        <live>true</live>
+        <enable><property>/sim/dcv2/enabled</property></enable>
+        <binding><command>dialog-apply</command></binding>
+    </checkbox>
+    <group>
+        <layout>hbox</layout>
+        <text>
+            <label>Ground shake intensity</label>
+            <enable>
+                <and>
+                    <property>/sim/dcv2/enabled</property>
+                    <property>/sim/dcv2/shake-ground-enabled</property>
+                </and>
+            </enable>
+        </text>
+        <text>
+            <halign>center</halign>
+            <label>0.22</label>
+            <format>%2.2f</format>
+            <live>true</live>
+            <property>/sim/dcv2/shake-ground-scale</property>
+            <enable>
+                <and>
+                    <property>/sim/dcv2/enabled</property>
+                    <property>/sim/dcv2/shake-ground-enabled</property>
+                </and>
+            </enable>
+        </text>
+    </group>
+    <slider>
+        <min>0.0</min>
+        <max>1.0</max>
+        <step>0.05</step>
+        <property>/sim/dcv2/shake-ground-scale</property>
+        <live>true</live>
+        <binding><command>dialog-apply</command></binding>
+        <enable>
+            <and>
+                <property>/sim/dcv2/enabled</property>
+                <property>/sim/dcv2/shake-ground-enabled</property>
+            </and>
+        </enable>
+    </slider>
+
+    <hrule />
+    <checkbox>
+        <halign>left</halign>
+        <label>Remember settings between sessions</label>
+        <property>/sim/dcv2/remember-settings</property>
+        <live>true</live>
+        <binding><command>dialog-apply</command></binding>
+    </checkbox>
+    <text>
+        <label>When disabled, DCV2 uses its default settings at the next FlightGear start.</label>
+    </text>
+    <hrule />
+    <text>
+        <label>Reset all DCV2 settings to defaults. Remember settings is unchanged.</label>
+    </text>
+    <button>
+        <legend>Reset to defaults</legend>
+        <binding>
+            <command>nasal</command>
+            <script>setprop("/sim/dcv2/reset-request", 1); fgcommand("dialog-update");</script>
+        </binding>
+    </button>
+    <hrule />
+    <text>
+        <label>Changes apply immediately while FlightGear is running.</label>
+    </text>
+    <button>
+        <legend>Close</legend>
+        <binding><command>dialog-close</command></binding>
+    </button>
+</PropertyList>
