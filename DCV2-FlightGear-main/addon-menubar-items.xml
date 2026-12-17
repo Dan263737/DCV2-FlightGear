@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+    <meta>
+        <file-type type="string">FlightGear add-on menu bar items</file-type>
+        <format-version type="int">1</format-version>
+    </meta>
+    <menubar-items>
+        <menu>
+            <label>DCV2</label>
+            <enabled type="bool">true</enabled>
+            <item>
+                <label>DCV2 Settings</label>
+                <binding>
+                    <command>dialog-show</command>
+                    <dialog-name>dcv2-options</dialog-name>
+                </binding>
+            </item>
+            <item>
+                <label>Enable / Disable DCV2</label>
+                <binding>
+                    <command>property-toggle</command>
+                    <property>/sim/dcv2/enabled</property>
+                </binding>
+            </item>
+        </menu>
+    </menubar-items>
+</PropertyList>
